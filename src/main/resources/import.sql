@@ -1,0 +1,1 @@
+insert into usuario (nome, login, email, senha) values ('Luis', 'lespinheiro', 'lepinheiro100@terra.com.br', 'edu');
